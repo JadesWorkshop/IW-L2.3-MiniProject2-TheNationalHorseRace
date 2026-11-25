@@ -25,7 +25,7 @@ Your task is to finish the website so that the pink and brown horse also work th
 
 1)   If you haven't already, check out the website and notice that when you click the "Run!" button next to the blue horse, the blue horse moves forward a bit. First thing we're going to work on is getting the other horses to do the same. This will be done in 3 parts: 1st, you'll need `querySelectors` to listen to the button and move the horse image, 2nd, you'll need to create `addEventListeners` for each button, and 3rd, you'll need to create a function that advances the horse once the button is clicked.
 
-2)   First, go to the `script.js` and notice that there are 2 `querySelctors`: one for the `blueButton`, and one for the `blueHorse`. We need the first to listen to when the "Run!" button is clicked, and we need the second to move the image of the horse. Do the same for the pink horse and the brown horse. If you're stuck look below for the code for the pink horse:
+2)   First, go to the `script.js` and notice that there are 2 `querySelectors`: one for the `blueButton`, and one for the `blueHorse`. We need the first to listen to when the "Run!" button is clicked, and we need the second to move the image of the horse. Do the same for the pink horse and the brown horse. If you're stuck look below for the code for the pink horse:
   ```
     const pinkButton = document.querySelector("#pink-button");
     const pinkHorse = document.querySelector("#pink-horse");
