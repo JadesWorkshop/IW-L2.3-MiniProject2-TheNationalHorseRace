@@ -23,21 +23,28 @@ const winner = document.querySelector("#winner");
 const advanceBlue = (e) => {
   blue_position += 1;
   changePosition(blueHorse, blue_position);
+  checkWinner(blue_position, "Blue");
 };
 const advancePink = (e) => {
  pink_position += 1;
   changePosition(pinkHorse, pink_position);
+  checkWinner(pink_position, "Pink");
 };
 const advanceBrown = (e) => {
  brown_position += 1;
   changePosition(brownHorse, brown_position);
+  checkWinner(brown_position, "Brown");
 };
 
 
 
 // Check for a winner
 const checkWinner = (position, color) => {
-
+  if (position >= 6) {
+    winner.textContent = `${color} Horse Wins!`;
+    return true;
+  }
+  return false;
 };
 
 

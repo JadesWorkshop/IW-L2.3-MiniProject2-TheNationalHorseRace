@@ -57,9 +57,14 @@ button {
 }
 
 #winner {
-  background-color: gold;
+  text-shadow:
+				-3px -3px 0 gold,
+				3px -3px 0 gold,
+				-3px 3px 0 gold,
+				3px 3px 0 gold;
   font-size: 100px;
   margin-top: 100px;
   padding: 10px;
   border-radius: 15px;
+  font-family: Impact;
 }
