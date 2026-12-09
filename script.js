@@ -15,9 +15,7 @@ const pinkHorse = document.querySelector("#pink-horse");
 const brownButton = document.querySelector("#brown-button");
 const brownHorse = document.querySelector("#brown-horse");
 const winner = document.querySelector("#winner");
-
-
-
+const restartButton = document.querySelector("#restart-button");
 
 // OnClick Functions Here
 const advanceBlue = (e) => {
@@ -37,19 +35,35 @@ const advanceBrown = (e) => {
 };
 
 
-
 // Check for a winner
 const checkWinner = (position, color) => {
   if (position >= 6) {
+ 
+    blueButton.disabled = true;
+    pinkButton.disabled = true;
+    brownButton.disabled = true;
+
     winner.textContent = `${color} Horse Wins!`;
-    return true;
+    return true;    
+   
   }
   return false;
 };
 
+const restartRace = (e) => {
+  blue_position = 1;
+  pink_position = 1;
+  brown_position = 1;
+  changePosition(blueHorse, blue_position);
+  changePosition(pinkHorse, pink_position);
+  changePosition(brownHorse, brown_position);
+  blueButton.disabled = false;
+  pinkButton.disabled = false;
+  brownButton.disabled = false;
 
 
 // Event Listeners Here
 blueButton.addEventListener("click", advanceBlue);
 pinkButton.addEventListener("click", advancePink);
 brownButton.addEventListener("click", advanceBrown);
+restartButton.addEventListener("click", restartRace);
